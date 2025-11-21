@@ -12,7 +12,7 @@ This Java console application provides core functionalities to manage employee d
 ## Technologies 💻
 - Java (OOP concepts) ☕
 - Collections Framework (HashMap) 🗃️
-- Command Line Interface with Scanner 🎛️
+
 
 ## How to Run ▶️
 1. Compile the Java file using:1. Compile the Java file using `javac EmployeeTimeTrackingApp.java`
@@ -20,4 +20,5 @@ This Java console application provides core functionalities to manage employee d
 3. Follow on-screen prompts for operations.
 
 ## Author
+
 Guru Ragavendar S
